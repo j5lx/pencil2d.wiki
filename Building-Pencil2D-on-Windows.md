@@ -24,7 +24,9 @@ This step is only needed if you want to use MSVC. If you want to use MinGW or if
 
 - Go to the [Visual Studio download page](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019) and download the **Build Tools for Visual Studio 2019** from the **Tools for Visual Studio 2019** section near the bottom of the page.
 - Run the installer, click continue. The installer might take a few moments to get everything ready.
-- For building Pencil2D, you need at least the MSVC VS 2019 C++ build tools and the Windows SDK. To install both of these as well as a few other components for C++ development, select **C++ build tools** from `Workloads → Desktop & Mobile`, then click Install.
+- For building Pencil2D, you need to select `Individual components → Compilers, build tools, and runtimes → MSVC vx - VS 2019 C++ x64/x86 build tools (vx.x)` and `Individual components → SDKs, libraries, and frameworks → Windows 10 SDK (10.x)`.
+  - If you want to *develop* Pencil2D, it is highly recommended that you also select `Individual components → Debugging and testing → Testing tools core features - Build Tools`
+  - For a more complete installation, you can also select `Workloads → Desktop & Mobile → C++ build tools` instead, but this is not strictly necessary to build Pencil2D.
 - Wait for the installation to complete. This might take a while, so be patient. Once the installation is complete, you must restart your computer.
 
 ### Install Qt
