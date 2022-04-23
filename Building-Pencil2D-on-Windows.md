@@ -36,7 +36,7 @@ This step is only needed if you want to use MSVC. If you want to use MinGW or if
 - Continue through the next few steps until you are asked for the installation folder. Make sure to select **Custom installation** and click next.
 - In the next step, choose the latest version of Qt 5 according to the toolchain you want to use:
   - If you want to use MSVC, select `Qt → Qt 5.15.x → MSVC 2019 64-bit`.
-  - If you want to use MinGW, select `Qt → Qt 5.15.x → MinGW 8.x 64-bit` and `Developer and Design Tools -> MinGW 8.x 64-bit`.
+  - If you want to use MinGW, select `Qt → Qt 5.15.x → MinGW 8.x 64-bit` and `Developer and Designer Tools -> MinGW 8.x 64-bit`.
 - Agree to the licenses and start the installation. It will take a long time to download all of the files, so be patient. When the installation is complete, press `Done` and it will launch Qt Creator for you.
 
 ## Get Source Code
