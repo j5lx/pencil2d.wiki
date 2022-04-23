@@ -16,7 +16,7 @@ If you are an *experienced Qt developer*, compiling Pencil2D would be extremely 
 
 Pencil2D is built upon Qt. In order to compile Pencil2D, you need to install Qt and a C++ toolchain.
 
-On Windows, two C++ toolchains are available: MSVC (Microsoft Visual C++) and MinGW (Minimalist GNU for Windows). MSVC is the toolchain maintained by Microsoft and is used by official Pencil2D builds, however MinGW doesn't require nearly as much disk space and is more convenient to install. Both are suitable for building Pencil2D.
+On Windows, two C++ toolchains are available: MSVC (Microsoft Visual C++) and MinGW (Minimalist GNU for Windows). MSVC is the toolchain maintained by Microsoft and is used by official Pencil2D builds, however MinGW doesn't require as much disk space and is more convenient to install. Both are suitable for building Pencil2D.
 
 ### Install MSVC (Optional)
 
