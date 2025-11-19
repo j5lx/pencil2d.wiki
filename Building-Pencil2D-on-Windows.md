@@ -60,16 +60,6 @@ Now it's time to build the application.
 
 If you see any errors, the issues tab at the bottom will display error messages. Please search the [Pencil2D Issue tracker](https://github.com/pencil2d/pencil/issues) or create an issue if you can't find anything. Be sure to include as much detail as you can in your report!
 
-### With Visual Studio
-
-Follow these steps if you prefer Visual Studio:
-
-1. Have a Visual Studio with C++ compiler installed. (VS2015 or later)
-2. Install Qt SDK that matches your VS version (e.g. Qt 5.15.x msvc2019 64bit if you use VS2019).
-3. Download and install the [Qt Visual Studio Add-in](http://doc.qt.io/archives/vs-addin/index.html).
-4. Open Visual Studio, from the Menu bar -> **Qt VS Tools** -> **Open Qt Project File (.pro)**, navigate to the Pencil2D source folder and select `pencil2d.pro`.
-- Build & run the project.
-
 ## Next steps
 
 Now that you can build Pencil2D, the next step is to learn about [navigating the source code](dive-into-code).
