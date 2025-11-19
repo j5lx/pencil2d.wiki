@@ -48,9 +48,7 @@ This step is only needed if you want to use MSVC and have not installed it yet. 
 
 ## Building the application
 
-Now it's time to build the application.
-
-### With Qt Creator (recommended)
+Now it's time to build the application. We recommend using Qt Creator, following these steps:
 
 - Open up the Qt Creator.
 - From the menu bar select **File** and then **Open File or Project**. Navigate to Pencil2D's root source folder and open `pencil2d.pro`.
