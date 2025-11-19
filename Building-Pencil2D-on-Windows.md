@@ -20,7 +20,7 @@ On Windows, two C++ toolchains are available: MSVC (Microsoft Visual C++) and Mi
 
 ### Install MSVC (Optional)
 
-This step is only needed if you want to use MSVC and have not installed it yet. If you want to use MinGW or if you have compiled C++ applications using Visual Studio before, you can skip this step and jump ahead to the next section (**Install Qt**).
+This step is only needed if you want to use MSVC and have not installed it yet. If you want to use MinGW or if you have built C++ applications using Visual Studio before, you can skip this step and jump ahead to the next section (**Install Qt**).
 
 - Go to the [Visual Studio download page](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2026) and download the **Build Tools for Visual Studio 2026** from the **Tools for Visual Studio** section near the bottom of the page.
 - Run the installer, click continue. The installer might take a few moments to get everything ready.
