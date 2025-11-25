@@ -16,7 +16,7 @@ If you are an *experienced Qt developer*, compiling Pencil2D will be extremely e
 
 Pencil2D is built upon Qt. In order to compile Pencil2D, you need to install Qt and a C++ toolchain.
 
-On Windows, two C++ toolchains are available: MSVC (Microsoft Visual C++) and MinGW (Minimalist GNU for Windows). MSVC is the toolchain maintained by Microsoft and is used by official Pencil2D builds, however MinGW doesn't require as much disk space and is more convenient to install. Both are suitable for building Pencil2D.
+On Windows, two C++ toolchains are available: MSVC (Microsoft Visual C++) and MinGW (Minimalist GNU for Windows). MSVC is the toolchain maintained by Microsoft and arguably more well-tested because it is used by official Pencil2D builds, however MinGW doesn't require as much disk space and is more convenient to install. Generally, both can be used to build Pencil2D.
 
 ### Install MSVC (Optional)
 
@@ -34,10 +34,10 @@ This step is only needed if you want to use MSVC and have not installed it yet. 
 - Open up the installer, click next.
 - Log in to your Qt Account, or create a new account if you don’t have one. Don't worry, creating a Qt account won't cost you a penny.
 - Continue through the next few steps until you are asked for the installation folder. Make sure to select **Custom installation** and click next.
-- In the next step, choose the latest version of Qt 6 according to the toolchain you plan to use:
-  - If you plan to use MSVC, select `Qt → Qt 6.##.# → MSVC 2022 64-bit`.
-  - If you plan to use MinGW, select `Qt → Qt 6.##.# → MinGW ##.#.# 64-bit` and a matching MinGW version from the `Qt → Build Tools` section.
-  - Additionally, select `Qt Multimedia` in the `Additional Libraries` subsection of your Qt version.
+- In the next step, choose the latest version of Qt according to the toolchain you plan to use:
+  - If you plan to use MSVC, select `Qt → Qt #.##.# → MSVC 2022 64-bit`.
+  - If you plan to use MinGW, select `Qt → Qt #.##.# → MinGW ##.#.# 64-bit` and a matching MinGW version from the `Qt → Build Tools` section.
+  - Unless you are using Qt version 5, additionally select `Qt Multimedia` in the `Additional Libraries` subsection of your Qt version.
   - Unless you’re already accustomed to working with C++ in another IDE/Editor, you should also select the latest version of Qt Creator.
 - Agree to the license(s) and start the installation. It may take some time to download all of the files, so be patient. When the installation is complete, decide whether you want it to launch Qt creator for you and press `Finish`.
 
@@ -48,7 +48,9 @@ This step is only needed if you want to use MSVC and have not installed it yet. 
 
 ## Building the application
 
-Now it's time to build the application. We recommend using Qt Creator, following these steps:
+Now it's time to build the application.
+
+### With Qt Creator (recommended)
 
 - Open up the Qt Creator.
 - From the menu bar select **File** and then **Open File or Project**. Navigate to Pencil2D's root source folder and open `pencil2d.pro`.
@@ -57,6 +59,15 @@ Now it's time to build the application. We recommend using Qt Creator, following
 - If everything goes well, Qt Creator will launch the Pencil2D application automatically and you're done!
 
 If you see any errors, the issues tab at the bottom will display error messages. Please search the [Pencil2D Issue tracker](https://github.com/pencil2d/pencil/issues) or create an issue if you can't find anything. Be sure to include as much detail as you can in your report!
+
+### With Visual Studio
+
+Follow these steps if you prefer Visual Studio:
+
+1. Have Visual Studio with a C++ compiler installed, as well as a version of Qt that is compatible with it (see above).
+3. Download and install the [Qt Visual Studio Tools Add-in](https://doc.qt.io/qtvstools/) from the menu bar → **Extensions** → **Manage Extensions** → **Online**.
+4. Open Visual Studio, from the menu bar → **Extensions** → **Qt VS Tools** -> **Open Qt Project File (.pro)**, navigate to the Pencil2D source folder and select `pencil2d.pro`.
+5. Build & run the project.
 
 ## Next steps
 
