@@ -31,7 +31,7 @@ This step is only needed if you want to use MSVC and have not installed it yet. 
 ### Install Qt
 
 1. Download the **Qt Online Installer** from [Qt Downloads](https://www.qt.io/download-qt-installer-oss)
-2. Open up the installer, click next.
+2. Run the installer, click next.
 3. Log in to your Qt Account, or create a new account if you don't have one yet. Don't worry, creating a Qt account won't cost you a penny.
 4. Continue through the next few steps until you are asked for the installation folder. Make sure to select **Custom installation** and click next.
 5. In the next step, choose the latest version of Qt according to the toolchain you plan to use:
