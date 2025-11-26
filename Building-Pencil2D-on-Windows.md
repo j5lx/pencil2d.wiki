@@ -37,7 +37,7 @@ This step is only needed if you want to use MSVC and have not installed it yet. 
 5. In the next step, choose the latest version of Qt according to the toolchain you plan to use:
    - If you plan to use MSVC, select `Qt → Qt #.##.# → MSVC 2022 64-bit`.
    - If you plan to use MinGW, select `Qt → Qt #.##.# → MinGW ##.#.# 64-bit` and a matching MinGW version from the `Qt → Build Tools` section.
-   - Unless you are using Qt version 5, additionally select `Qt Multimedia` in the `Additional Libraries` subsection of your Qt version.
+   - Unless you selected Qt version 5, additionally select `Qt Multimedia` in the `Additional Libraries` subsection of your Qt version.
    - Unless you're already accustomed to working with C++ in another IDE/Editor, you should also select the latest version of Qt Creator.
 6. Agree to the license(s) and start the installation. It may take some time to download all of the files, so be patient. When the installation is complete, decide whether you want it to launch Qt creator for you and press `Finish`.
 
